@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153e3b">
+<title>Almavia · Viajes en familia</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Text:ital@0;1&display=swap');
+:root{--ink:#172e2b;--forest:#15473e;--muted:#51645e;--line:#d2ddd5;--paper:#fcfcf8;--pale:#eef3ea;--orange:#e79d61;color:var(--ink);font:16px/1.48 "DM Sans",system-ui,sans-serif;background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:var(--forest);text-underline-offset:.2em}button,a,input,select,textarea{touch-action:manipulation}button,input,textarea,select{font:inherit;color:inherit}button,.action{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #c87531;outline-offset:3px}
+nav,.shell{width:min(1160px,calc(100% - 64px));margin:auto}header{border-bottom:1px solid var(--line);background:#fff}nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:inline-flex;align-items:center;gap:9px;font:2rem 'DM Serif Text',Georgia,serif;text-decoration:none;letter-spacing:-.055em}.symbol{width:34px;height:34px;color:var(--forest)}.navlinks{display:flex;gap:25px}.navlinks a{font-size:.94rem;text-decoration:none;font-weight:600}.navlinks a:hover{text-decoration:underline}
+.hero{background:#eaf0e7;position:relative;overflow:hidden}.heroInner{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:3rem;min-height:305px;padding:28px 0}.kicker{color:var(--forest);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.78rem;margin:0 0 10px}h1,h2,h3{font-family:"DM Serif Text",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.045em}h1{font-size:clamp(3rem,5.5vw,5rem);line-height:.98}h1 em{color:#356c56;font-weight:400}h2{font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.15}h3{font-size:1.55rem}.intro{color:var(--muted);max-width:470px;margin:.9rem 0 0}.postcard{display:block;position:relative;width:100%;height:250px;overflow:hidden;border-radius:100px 9px 90px 9px;background:linear-gradient(148deg,#b9d8d8 10%,#85b9b3 47%,#518477 48%,#3e7563 62%,#efd7ab 63%,#8dc3be 82%)}.postcard img{width:100%;height:100%;object-fit:cover;object-position:center 56%;display:block}.shell.main{padding:32px 0 45px}section{scroll-margin-top:20px}.panel{border:1px solid var(--line);border-radius:18px;background:white;padding:clamp(19px,3vw,34px);box-shadow:0 3px 10px #18342606}.heading{display:flex;gap:13px;align-items:center;margin-bottom:24px}.iconBox{width:45px;height:45px;border-radius:14px;background:var(--pale);display:grid;place-items:center;flex:none}.iconBox svg{width:23px;height:23px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.wide{grid-column:span 2}.full{grid-column:1/-1}label,.label{font-weight:600;font-size:.91rem;display:block}.field{display:block;width:100%;margin-top:6px;border:1px solid #b7c8bd;border-radius:8px;padding:11px 12px;background:#fff;min-height:46px;font-weight:400}input[type=date]{min-width:0}input::placeholder,textarea::placeholder{color:#6c7771}details{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}summary{cursor:pointer;font-weight:600}details .grid{margin:14px 0}.actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}.action{padding:12px 21px;border:1px solid var(--forest);border-radius:9px;background:var(--forest);color:white;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px}.action:hover{background:#246052}.action.alt{background:white;color:var(--forest);border-color:var(--line)}.action.alt:hover{background:var(--pale)}button:disabled{opacity:.6;cursor:wait}.minor{font-size:.9rem;color:var(--muted);margin:.5rem 0}.hint{font-size:.88rem;color:var(--muted)}.budget,.results{margin-top:24px}.total{padding:14px 18px;border-radius:9px;background:var(--pale);margin-top:18px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.total b{font-size:1.2rem}.budget .heading{margin-bottom:8px}.budget .grid{margin-top:17px}.status{white-space:pre-wrap}.report{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;margin:16px 0}.sources a{overflow-wrap:anywhere}.sources li{margin:.5rem 0}.verification{border-left:3px solid var(--orange);padding-left:12px;color:var(--muted);margin:1.2rem 0}.linkList{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.linkList a{border:1px solid var(--line);padding:7px 12px;border-radius:20px;text-decoration:none}.linkList a:hover{background:var(--pale)}[hidden]{display:none!important}footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:var(--muted);font-size:.9rem}#promptbox{min-height:220px}
+@media(max-width:760px){nav,.shell{width:calc(100% - 32px)}.heroInner{grid-template-columns:1.35fr 1fr;gap:14px;min-height:220px}.postcard{height:180px;border-radius:60px 8px 50px 8px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.hero h1{font-size:2.9rem}.intro{font-size:.95rem}.shell.main{padding-top:18px}.heading{margin-bottom:17px}.navlinks{gap:13px}.brand{font-size:1.7rem}nav{min-height:61px}}
+@media(max-width:520px){.heroInner{display:block;padding:24px 0}.postcard{display:none}.hero h1{font-size:2.95rem}.wide{grid-column:1/-1}.panel{border-radius:12px;padding:17px}.grid{gap:12px}.field{padding:10px 8px}.action{width:100%}.actions{gap:8px}.navlinks a{font-size:.86rem}.kicker{font-size:.75rem}.symbol{width:28px}.intro{margin-top:9px}.total{display:block}.total b{display:block}.shell.main{padding-bottom:25px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Principal"><a class="brand" href="#inicio"><svg class="symbol" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12" fill="currentColor"/><path d="M6 27 18 10l5 9 3-5 8 13H6Z" stroke="#faf9e6" stroke-width="2" stroke-linejoin="round"/><path d="m15 15 3 3 2-3" stroke="#faf9e6" stroke-width="2"/><circle cx="29" cy="9" r="2.4" fill="#e79d61"/></svg>Almavia</a><div class="navlinks"><a href="#viaje">Mi viaje</a><a href="#presupuesto">Presupuesto</a></div></nav></header>
+<main id="inicio"><div class="hero"><div class="shell heroInner"><div><p class="kicker">Viajes en familia</p><h1>¿A dónde <em>vamos?</em></h1><p class="intro">Reciban un plan día a día con vuelos, hotel con comidas, visitas y presupuesto familiar, listo para revisar con cada proveedor.</p></div><div class="postcard"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Casas de colores junto al mar en la costa italiana" onerror="this.hidden=true"></div></div></div>
+<div class="shell main"><section class="panel" id="viaje"><div class="heading"><span class="iconBox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M8 10v8m8-8v8"/></svg></span><h2>Cuéntenme su plan</h2></div>
+<label for="message">¿Qué viaje tienen en mente?</label>
+<textarea id="message" class="field" rows="2" maxlength="2000" placeholder="Queremos ir a Argentina del 5 al 15 de junio de 2027. Nos gusta comer bien y viajar sin tantas escalas."></textarea>
+<div class="actions"><a id="startChat" class="action" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">Consultar al asesor en ChatGPT</a><button class="action alt" id="copyFirst">Copiar consulta</button></div>
+<p class="minor">El asesor buscará el vuelo más barato que pueda verificar y la combinación que mejor equilibre precio, comodidad y servicio. El plan reúne los enlaces oficiales y el costo en COP por persona.</p><p class="hint" id="chatHint" role="status">Se abrirá tu ChatGPT. Envía el mensaje con búsqueda web para recibir el informe y seguir conversando allí.</p>
+<details id="structured"><summary>Ajustar viajeros, fechas y preferencias</summary><form id="form"><div class="grid"><label class="wide">Saliendo de<input class="field" id="origin" required maxlength="90" value="Bogotá, Colombia"></label><label class="wide">Destino<input class="field" id="destination" required maxlength="100" placeholder="Ciudad o país"></label><label>Fecha de ida<input class="field" type="date" id="departure" required></label><label>Fecha de regreso<input class="field" type="date" id="returnDate" required></label><label>Adultos<input class="field" type="number" id="adults" required min="1" max="50" value="2"></label><label>Menores<input class="field" type="number" id="children" required min="0" max="30" value="0"></label><label id="agesField" class="full" hidden>Edades de los menores durante el viaje<input class="field" id="ages" maxlength="100" placeholder="Por ejemplo, 5 y 11 años"></label></div>
+<details><summary>Preferencias de hotel y del viaje</summary><div class="grid"><label class="wide">Tipo de hotel<select class="field" id="hotel"><option>Priorizar 5 estrellas o restaurante destacado</option><option>Solo hoteles de 5 estrellas</option><option>Mejor relación calidad-precio</option></select></label><label class="wide">Comidas incluidas<select class="field" id="meals"><option>Mínimo dos comidas al día</option><option>Pensión completa</option><option>Todo incluido</option><option>Solo desayuno</option></select></label><label class="full">Otros detalles<textarea class="field" id="extra" maxlength="800" placeholder="Habitaciones, presupuesto máximo en COP, accesibilidad o lugares que quieren conocer"></textarea></label></div></details>
+<div class="actions"><button class="action alt" id="go" type="submit">Consultar guía y disponibilidad</button><span class="hint">Presupuesto en pesos colombianos (COP).</span></div></form></details></section>
+<section id="results" class="panel results" hidden aria-labelledby="resTitle"><h2 id="resTitle">Su investigación</h2><p class="status" id="status" role="status"></p><div class="report" id="report"></div><ul class="sources" id="sources"></ul><div id="handoff" hidden><div class="actions"><a id="chatLink" class="action" target="_blank" rel="noopener noreferrer">Investigar en ChatGPT</a><button id="copy" class="action alt">Copiar consulta</button></div><details><summary>Ver la consulta</summary><textarea class="field" readonly id="promptbox"></textarea></details></div><div id="trip-weather"></div><h3>Consultar disponibilidad</h3><div id="links" class="linkList"></div><p class="verification">Antes de reservar, revisen el precio final con impuestos, el equipaje y las comidas incluidas en la tarifa exacta de la habitación.</p></section>
+<section id="presupuesto" class="panel budget"><h2>Presupuesto por persona</h2><p class="minor">Ingresen el total cotizado para toda la familia en cada categoría, en COP. El reparto es igual por viajero.</p><div class="grid" id="costs"></div><div class="total" aria-live="polite"><span id="total">Sin valores ingresados</span><b id="each"></b></div></section></div></main><footer>Almavia · Planificador familiar &nbsp;·&nbsp; <a href="./Atlas-familiar.html" download>Descargar página para la familia</a></footer>
+<script>(() => {
+  "use strict";
+
+  const base = "https://es.wikivoyage.org";
+  const plain = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
+  const pageUrl = title => base + "/wiki/" + encodeURIComponent(title.replaceAll(" ", "_"));
+
+  async function wiki(params, signal) {
+    const url = new URL(base + "/w/api.php");
+    url.search = new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params });
+    const response = await fetch(url, { signal, credentials: "omit", referrerPolicy: "no-referrer" });
+    if (!response.ok) throw new Error("Fuente no disponible.");
+    return response.json();
+  }
+
+  async function locateGuide(destination, signal) {
+    const find = page => wiki({ action: "parse", page, redirects: "1", prop: "sections|revid" }, signal);
+    const direct = (await find(destination)).parse;
+    if (direct) return direct;
+    const search = await wiki({ action: "opensearch", search: destination, limit: "8", namespace: "0" }, signal);
+    // Only accept a spelling or accent variant automatically, never a different place.
+    const title = search[1]?.find(value => plain(value) === plain(destination));
+    return title ? (await find(title)).parse : null;
+  }
+
+  function parseAttractions(markup) {
+    const template = document.createElement("template");
+    template.innerHTML = markup;
+    const doc = template.content;
+    for (const node of doc.querySelectorAll(".mw-editsection,.reference,.geo,.listing-coordinates,.noprint,.metadata,table,figure,style,script,sup")) node.remove();
+    const seen = new Set();
+    const add = text => {
+      const value = text.replace(/\s+/g, " ").replace(/^\d+\s+/, "").trim();
+      if (value.length >= 3 && value.length <= 95 && !/^[\d\s.,]+$/.test(value)) seen.add(value);
+    };
+    for (const item of doc.querySelectorAll(".listing-name,.vcard .fn,.listing .fn")) add(item.textContent);
+    if (seen.size < 3) {
+      for (const item of doc.querySelectorAll("li")) {
+        const start = item.textContent.trim();
+        const name = item.querySelector("strong,b,a");
+        if (name && start.startsWith(name.textContent.trim())) add(name.textContent);
+      }
+    }
+    return [...seen].slice(0, 6);
+  }
+
+  async function destinationGuide(trip) {
+    const destination = String(trip.destination || "").trim();
+    if (!destination) throw new Error("Escribe el destino que quieres investigar.");
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 16000);
+    try {
+      const guide = await locateGuide(destination, controller.signal);
+      if (!guide) return {
+        text: "No encontramos una guía con ese nombre exacto. Prueba con el nombre de la ciudad o el país en español. También puedes continuar con la investigación completa.",
+        sources: []
+      };
+      const url = pageUrl(guide.title);
+      const sources = [{ title: "Wikiviajes · " + guide.title, url }];
+      const date = new Intl.DateTimeFormat("es-CO", { dateStyle: "long", timeStyle: "short" }).format(new Date());
+      const lines = ["Guía de " + guide.title, "Consultada el " + date + " (hora local)."];
+      const sections = guide.sections || [];
+      const matches = [
+        { re: /^(ver|que ver|visitar|lugares de interes|atracciones|sitios de interes)$/, title: "Visitas" },
+        { re: /^(otros destinos|ciudades|principales ciudades)$/, title: "Destinos para el recorrido" }
+      ];
+      const selected = matches.map(group => ({ ...group, section: sections.find(s => group.re.test(plain(s.line))) })).filter(s => s.section);
+      const entries = await Promise.all(selected.map(async ({title,section}) => {
+        const sectionUrl = url + "#" + encodeURIComponent(section.anchor);
+        const data = await wiki({ action: "parse", oldid: guide.revid, section: section.index, prop: "text", disableeditsection: "1" }, controller.signal).catch(() => null);
+        const names = data?.parse?.text ? parseAttractions(data.parse.text) : [];
+        return { title, sectionUrl, names, heading: section.line };
+      }));
+      for (const entry of entries) {
+        sources.push({ title: guide.title + " · " + entry.heading, url: entry.sectionUrl });
+        if (entry.names.length) lines.push(entry.title + "\n" + entry.names.map(n => "• " + n).join("\n"));
+      }
+      if (!entries.some(e => e.names.length)) lines.push("Abre la guía enlazada para explorar el destino. No se pudieron identificar lugares concretos de forma automática.");
+      lines.push("Estos lugares provienen de la guía colaborativa Wikiviajes. Consulta horarios, entradas y disponibilidad con cada operador para las fechas de tu viaje.");
+      return { text: lines.join("\n\n"), sources };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  window.researchTrip = async function researchTrip(trip) {
+    const guide = await destinationGuide(trip).catch(() => ({
+      text: "No se pudo consultar Wikiviajes en este momento. Puedes reintentar la búsqueda o abrir la investigación completa en ChatGPT.",
+      sources: []
+    }));
+    guide.text = guide.text + "\n\nVuelos y hoteles pendientes de cotizar. Continúa la investigación en ChatGPT o revisa los proveedores para tus fechas.";
+    return guide;
+  };
+})();
+</script>
+<script>(() => {
+  let sequence = 0;
+  const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  function element(tag, text) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    return node;
+  }
+  async function fetchJson(endpoint, parameters) {
+    const url = new URL(endpoint);
+    url.search = new URLSearchParams(parameters);
+    const response = await fetch(url, {signal: AbortSignal.timeout(10000)});
+    if (!response.ok) throw new Error('Fallo de consulta');
+    return response.json();
+  }
+  window.renderTripWeather = async trip => {
+    const token = ++sequence;
+    const container = document.getElementById('trip-weather');
+    if (!container) return;
+    const status = element('p', 'Consultando el pronóstico…');
+    const source = element('a', 'Fuente meteorológica · Open-Meteo');
+    source.href = 'https://open-meteo.com/';
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    container.replaceChildren(element('h3', 'Clima durante el viaje'), status, source);
+    if (Date.parse(trip.departure + 'T12:00:00Z') - Date.now() > 17 * 86400000) {
+      status.textContent = 'Open-Meteo publica hasta 16 días de pronóstico. Vuelve a consultar cuando se acerque la salida.';
+      return;
+    }
+    const [city, region] = String(trip.destination).split(',').map(p => p.trim());
+    try {
+      const places = await fetchJson('https://geocoding-api.open-meteo.com/v1/search', {name: city, count: 10, language: 'es'});
+      if (sequence !== token) return;
+      const candidates = (places.results || []).filter(p => /^PPL/.test(p.feature_code) &&
+        (!region || [p.country, p.country_code, p.admin1].some(name => normalize(name) === normalize(region))));
+      if (!candidates.length) {
+        status.textContent = 'Escribe una ciudad como destino para consultar su clima. Puedes añadir el país después de una coma.';
+        return;
+      }
+      const describe = p => [p.name, p.admin1, p.country].filter(Boolean).join(', ');
+      const select = element('select', '');
+      select.setAttribute('aria-label', 'Ciudad del pronóstico');
+      let revision = 0;
+      async function showForecast(place) {
+        const request = ++revision;
+        status.textContent = 'Consultando el pronóstico para ' + describe(place) + '…';
+        try {
+          const data = await fetchJson('https://api.open-meteo.com/v1/forecast', {
+            latitude: place.latitude, longitude: place.longitude, timezone: 'auto', forecast_days: 16,
+            daily: 'temperature_2m_min,temperature_2m_max,precipitation_probability_max'
+          });
+          if (sequence !== token || revision !== request) return;
+          const daily = data.daily;
+          const days = daily.time.map((date, i) => ({date, low: daily.temperature_2m_min[i], high: daily.temperature_2m_max[i], rain: daily.precipitation_probability_max[i]}))
+            .filter(d => d.date >= trip.departure && d.date <= trip.returnDate && Number.isFinite(d.low) && Number.isFinite(d.high));
+          if (!days.length) {
+            status.textContent = 'El proveedor todavía no devuelve un pronóstico para esas fechas.';
+            return;
+          }
+          const dateLabel = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('es-CO', {day:'numeric',month:'short',timeZone:'UTC'});
+          status.textContent = describe(place) + ' · ' + dateLabel(days[0].date) + ' al ' + dateLabel(days[days.length-1].date)
+            + '. Mínima prevista de ' + Math.round(Math.min(...days.map(d => d.low))) + ' °C y máxima de '
+            + Math.round(Math.max(...days.map(d => d.high))) + ' °C.';
+          const rain = days.map(d => d.rain).filter(Number.isFinite);
+          if (rain.length) status.textContent += ' Probabilidad diaria de precipitación de hasta ' + Math.max(...rain) + ' %.';
+          status.textContent += ' Consultado el ' + new Date().toLocaleDateString('es-CO') + '.';
+        } catch {
+          if (sequence === token && revision === request) status.textContent = 'El servicio meteorológico no pudo responder. Intenta consultar más tarde.';
+        }
+      }
+      if (candidates.length > 1) {
+        select.append(new Option('Elige la ciudad del pronóstico', ''));
+        candidates.forEach((p,i) => select.append(new Option(describe(p), String(i))));
+        select.addEventListener('change', () => {
+          if (select.value !== '') showForecast(candidates[Number(select.value)]);
+          else { revision++; status.textContent = 'Selecciona la ciudad que van a visitar.'; }
+        });
+        status.textContent = 'Hay varias ubicaciones posibles. Selecciona la ciudad que van a visitar.';
+        container.insertBefore(select, source);
+      } else await showForecast(candidates[0]);
+    } catch {
+      if (sequence === token) status.textContent = 'No se pudo consultar el clima en este momento.';
+    }
+  };
+})();
+</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const travelFields=["origin","destination","departure","returnDate","adults","children","ages","hotel","meals","extra"];
+const categories=["Vuelos de ida y vuelta","Hotel por toda la estadía","Comidas adicionales","Traslados y transporte","Entradas y actividades","Seguro y otros gastos"];
+const formatter=new Intl.NumberFormat("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0});
+const key="almavia.plan.v1";let stored={};try{stored=JSON.parse(localStorage.getItem(key))||{}}catch{}
+categories.forEach((name,i)=>{const label=document.createElement("label");label.textContent=name;const input=document.createElement("input");Object.assign(input,{className:"field",type:"number",id:"cost"+i,min:"0",step:"1",placeholder:"Sin cotizar"});label.append(input);el("costs").append(label)});
+const fields=["message",...travelFields,...categories.map((_,i)=>"cost"+i)];
+fields.forEach(id=>{if(typeof stored[id]==="string")el(id).value=stored[id]});
+function localDate(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")}
+function update(){const count=Number(el("adults").value)+Number(el("children").value);const numbers=categories.map((_,i)=>el("cost"+i)).filter(i=>i.value!==""&&i.validity.valid);const sum=numbers.reduce((n,i)=>n+Number(i.value),0);el("total").textContent=numbers.length?(numbers.length===categories.length?"Total familiar":"Subtotal familiar")+" · "+formatter.format(sum)+" ("+numbers.length+"/"+categories.length+" categorías)":"Sin valores ingresados";el("each").textContent=numbers.length&&count>0?formatter.format(sum/count)+" por persona":"";el("agesField").hidden=!Number(el("children").value);el("ages").required=!el("agesField").hidden;el("departure").min=localDate(new Date());const min=new Date((el("departure").value||el("departure").min)+"T12:00:00");min.setDate(min.getDate()+1);el("returnDate").min=localDate(min);try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(fields.map(id=>[id,el(id).value]))))}catch{}}
+let version=0;
+fields.forEach(id=>el(id).addEventListener("input",()=>{update();if(travelFields.includes(id)){version++;el("results").hidden=true;el("go").disabled=false;el("go").textContent="Consultar guía y disponibilidad"}}));update();
+function tripData(){const t=Object.fromEntries(travelFields.slice(0,6).map(id=>[id,el(id).value.trim()]));t.adults=Number(t.adults);t.children=Number(t.children);t.preferences=[el("hotel").value,el("meals").value,t.children?"Edades: "+el("ages").value:"",el("extra").value].filter(Boolean).join(". ");return t}
+const packageInstructions = [
+ "Somos una familia que quiere elegir un paquete que pueda reservar. Investiga en internet el día de la consulta. Trabaja en español. Si faltan datos imprescindibles para cotizar (año, ciudad de salida, viajeros, edades o habitaciones), pregúntanos solo por ellos. Si damos un país, propone una ruta realista con ciudades, noches y aeropuerto de entrada y salida.",
+ "Vuelos. Compara hasta tres opciones para las fechas, el grupo completo y todos los tramos de ida y vuelta. Consulta las páginas oficiales de reserva de las aerolíneas y enlázalas. Anota compañía, aeropuertos, horarios, duración, escalas, equipaje y tarifa final con tasas y cargos. Señala la más barata entre las opciones verificadas y la de mejor relación calidad/precio. Explica la diferencia en pesos y tiempo. No prometas el precio más bajo del mercado.",
+ "Hoteles. En viajes de playa y mar busca primero todo incluido, piscinas y acceso directo al mar. Confirma en la web oficial los servicios, qué comidas y bebidas cubre la tarifa, restricciones y posibles cargos adicionales. Compara hasta tres opciones en sus webs oficiales con las fechas, número y ocupación de habitaciones solicitados. Identifica la habitación y la tarifa exacta, impuestos y tasas en destino, cancelación, restaurante y las comidas incluidas cada día. Una foto, un restaurante en el hotel o una descripción general no prueban la media pensión. Prioriza cinco estrellas o restaurante destacado, con al menos dos comidas si no pedimos otro régimen.",
+ "Itinerario. Propón visitas día a día con horarios y traslados razonables. Busca el precio de cada entrada en la web oficial del lugar o del operador, indicando moneda, tarifa por adulto y por menor según su edad, y total familiar. Identifica actividades de acceso gratuito con su fuente. Incluye transporte aeropuerto-hotel y entre ciudades, comidas no cubiertas y tasas. Evita contar dos veces las comidas, los traslados y las entradas incluidas.",
+ "Paquete recomendado. Reúne los vuelos, noches de hotel, comidas, traslados y actividades elegidos. Incluye una tabla con cantidad, costo unitario, subtotal en moneda original y COP, estado, fuente oficial y fecha y hora de consulta. Resume el subtotal confirmado, el subtotal estimado, la suma conocida para toda la familia y el promedio por viajero. Separa cualquier importe pendiente sin tratarlo como cero. Documenta la tasa de cambio y su fuente y fecha. Ofrece una alternativa más económica si existe y explica qué cambia.",
+ "Para cada importe identifica si es cotización comprobada para nuestras fechas, estimación o dato pendiente. Enlaza la página específica cuando sea posible e indica vigencia solo si el proveedor la publica. Si no puedes consultar la disponibilidad o el precio final, dilo y da el enlace para verificar sin inventar cifras ni garantías. Revisa requisitos de ingreso según nacionalidad y avisos de viaje con fuentes oficiales."
+].join("\n\n");
+function promptFor(t){return "Viaje desde "+t.origin+" a "+t.destination+" del "+t.departure+" al "+t.returnDate+" para "+t.adults+" adultos y "+t.children+" menores. Preferencias: "+t.preferences+".\n\n"+packageInstructions}
+function link(container,title,url){try{const parsed=new URL(url);if(!["https:","http:"].includes(parsed.protocol))return;const a=document.createElement("a");a.textContent=title;a.href=parsed.href;a.target="_blank";a.rel="noopener noreferrer";if(container.tagName==="UL"){const li=document.createElement("li");li.append(a);container.append(li)}else container.append(a)}catch{}}
+function manual(t,p){el("promptbox").value=p;el("chatLink").href="https://chatgpt.com/?q="+encodeURIComponent(p);el("handoff").hidden=false}
+el("copy").onclick=async()=>{try{await navigator.clipboard.writeText(el("promptbox").value);el("copy").textContent="Consulta copiada"}catch{el("promptbox").closest("details").open=true;el("promptbox").select();el("copy").textContent="Selecciona y copia el texto"}};
+el("form").onsubmit=async event=>{event.preventDefault();const t=tripData();if(!t.origin||!t.destination){el(!t.origin?"origin":"destination").focus();return}const seq=++version;const p=promptFor(t);window.renderTripWeather?.(t);el("results").hidden=false;el("handoff").hidden=true;el("copy").textContent="Copiar consulta";el("report").textContent="";el("sources").replaceChildren();el("links").replaceChildren();const dates=t.departure+" a "+t.returnDate;
+link(el("links"),"Vuelos en Google","https://www.google.com/travel/flights?q="+encodeURIComponent("Vuelos de "+t.origin+" a "+t.destination+" "+dates+" para "+t.adults+" adultos y "+t.children+" niños")+"&curr=COP");const hotel=new URL("https://www.booking.com/searchresults.es.html");hotel.search=new URLSearchParams({ss:t.destination,checkin:t.departure,checkout:t.returnDate,group_adults:t.adults,group_children:t.children,selected_currency:"COP"});link(el("links"),"Hoteles en Booking",hotel);link(el("links"),"Turismo oficial","https://www.google.com/search?q="+encodeURIComponent(t.destination+" sitio oficial de turismo actividades"));el("status").textContent="Buscando fuentes para su viaje…";el("results").scrollIntoView({behavior:"smooth",block:"start"});el("go").disabled=true;el("go").textContent="Investigando…";
+try{if(typeof window.researchTrip!=="function")throw Error();const r=await window.researchTrip(t);if(seq!==version)return;if(!r||typeof r.text!=="string"||!r.text.trim())throw Error();el("status").textContent="Consulta para "+t.destination+" · "+new Date().toLocaleDateString("es-CO");el("report").textContent=r.text;(r.sources||[]).forEach(s=>link(el("sources"),s.title||s.url,s.url))}catch(e){if(seq!==version)return;el("status").textContent="La investigación automática no está disponible en esta página. Abre la consulta preparada en ChatGPT, activa la búsqueda web y envíala para obtener el informe con fuentes.";manual(t,p)}finally{if(seq===version){el("go").disabled=false;el("go").textContent="Consultar guía y disponibilidad"}}};
+function chatPrompt(){
+ const t=tripData(), message=el("message").value.trim();
+ const details=el("structured").open?["Origen "+t.origin,t.destination?"Destino "+t.destination:"",t.departure?"Ida "+t.departure:"",t.returnDate?"Regreso "+t.returnDate:"",t.adults+" adultos, "+t.children+" menores",t.preferences].filter(Boolean).join(". "):"Salida habitual de Bogotá, Colombia. Preferimos cinco estrellas o un hotel con restaurante destacado y al menos dos comidas incluidas.";
+ return "Eres nuestro asesor de viajes en familia. "+(message?"Nuestro mensaje: "+message:"Ayúdanos a planear el viaje.")+"\nPreferencias y datos opcionales: "+details+"\nDa prioridad a nuestro mensaje si hay diferencias.\n\n"+packageInstructions;
+}
+function refreshChat(){el("startChat").href="https://chatgpt.com/?q="+encodeURIComponent(chatPrompt());el("copyFirst").textContent="Copiar consulta"}
+el("structured").addEventListener("toggle",refreshChat);fields.forEach(id=>el(id).addEventListener("input",refreshChat));refreshChat();
+el("copyFirst").onclick=async()=>{try{await navigator.clipboard.writeText(chatPrompt());el("copyFirst").textContent="Consulta copiada"}catch{el("handoff").hidden=false;el("results").hidden=false;manual(tripData(),chatPrompt());el("promptbox").closest("details").open=true;el("promptbox").focus();el("promptbox").select();el("chatHint").textContent="Seleccionamos la consulta abajo para que puedas copiarla."}};
+</script></body></html>
